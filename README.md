@@ -2,7 +2,7 @@
 
 <!-- PROFILE_BANNER_START -->
 <p align="center">
-  <img src=".github/assets/profile-banner-5f53ec1008fe.svg" alt="TAJ - Full-Stack Product Engineer" width="100%">
+  <img src=".github/assets/profile-banner-cc2550bd584d.svg" alt="TAJ - Full-Stack Product Engineer" width="100%">
 </p>
 <!-- PROFILE_BANNER_END -->
 
@@ -16,7 +16,7 @@
 
 <!-- ABOUT-ME:START -->
 <p align="center">
-  <img src=".github/assets/about-me-20261130-055431.svg" alt="TAJ - Full-Stack Product Engineer" width="100%">
+  <img src=".github/assets/about-me-20261207-055613.svg" alt="TAJ - Full-Stack Product Engineer" width="100%">
 </p>
 <!-- ABOUT-ME:END -->
 
@@ -123,8 +123,8 @@ Architecting an open-source ecosystem for synchronized, cue-driven interactive v
 <!-- STATS_CARDS_START -->
 <div align="center">
 
-<img src=".github/assets/github-stats-b36938.svg" alt="Taj's GitHub Stats" width="48%" />
-<img src=".github/assets/top-langs-b36938.svg" alt="Top Languages" width="48%" />
+<img src=".github/assets/github-stats-581313.svg" alt="Taj's GitHub Stats" width="48%" />
+<img src=".github/assets/top-langs-581313.svg" alt="Top Languages" width="48%" />
 
 </div>
 <!-- STATS_CARDS_END -->
@@ -154,7 +154,7 @@ Architecting an open-source ecosystem for synchronized, cue-driven interactive v
       <h3>💡 Random Dev Fact</h3>
       <!-- RANDOM_FACT_START -->
 <p align="center">
-  <img src=".github/assets/dev-trivia-02-ea8313.svg" alt="AI &amp; MIGRATION: Migrated legacy CodeIgniter apps into Laravel with AI help." width="100%" />
+  <img src=".github/assets/dev-trivia-07-2dd83c.svg" alt="WAR STORIES: I once broke production with a single missing comma." width="100%" />
 </p>
 <!-- RANDOM_FACT_END -->
     </td>
